@@ -1,0 +1,5 @@
+# Lv5 挑戰 Paper Squad
+langgraph>=0.4
+pydantic>=2
+arxiv>=2.1
+# 接真的 LLM：pip install "langchain[google-genai]"

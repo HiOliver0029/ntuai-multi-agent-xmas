@@ -1,0 +1,4 @@
+# 主線範例 xmas_squad（方式 B：pip install -r requirements.txt）
+langgraph>=0.4
+pydantic>=2
+# 卡片大賽接真的 LLM 時再另外安裝，例如：pip install "langchain[google-genai]"

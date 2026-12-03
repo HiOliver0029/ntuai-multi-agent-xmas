@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 機密：API key 不要 commit
+.env
+*.key
+
+# 系統檔
+.DS_Store
+Thumbs.db
