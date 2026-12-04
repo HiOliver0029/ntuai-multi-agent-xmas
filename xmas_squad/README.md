@@ -53,6 +53,8 @@ uv run --with "langchain[google-genai]" xmas_squad.py
 
 ## 分級練習
 
+每一關的參考解答在 [`../solutions/`](../solutions/README.md)，建議先自己做，卡住或做完再對答案。
+
 | 等級 | 練習 | 要改哪裡 |
 | --- | --- | --- |
 | Lv1 新手 | 換成你自己的交換對象與預算；在 `GIFT_SHOP` 加 2 個禮物 | 檔案最上方「新手可以改這裡」 |

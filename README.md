@@ -43,6 +43,14 @@ NTUAI 技術社課・聖誕特別場｜2026/12/7（一）19:00–21:00｜新生�
 | `xmas_squad/README.md` | 接真實 LLM 的方法與 Lv1–Lv5 闖關表 |
 | `paper_squad/` | Lv5 研究生挑戰：論文速讀小隊（`squad_starter.py` 有 3 個 TODO，`squad.py` 是解答） |
 | `docs/課前準備清單.md` | 安裝步驟與常見問題 |
+| `solutions/` | Lv1–Lv5 闖關詳解：每關一支可執行的參考解，說明在 `solutions/README.md`；Colab 版是 `solutions_colab.ipynb` |
+
+## 闖關詳解
+
+做完一關就可以對答案：[`solutions/README.md`](solutions/README.md) 有每一關的答案、原理、應該看到的結果與常見錯誤。建議先自己試，卡住超過 5 分鐘再看。
+
+- 本機：`cd solutions` → `uv run lv1.py`（其他關卡把檔名換掉）
+- Colab：[打開 solutions_colab.ipynb](https://colab.research.google.com/github/HiOliver0029/ntuai-multi-agent-xmas/blob/main/solutions/solutions_colab.ipynb)，由上而下按 ▶
 
 ## 架構
 
